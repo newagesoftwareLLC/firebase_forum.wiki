@@ -1,8 +1,8 @@
 1) Create a [Firebase.com](https://firebase.google.com) account. Create a project.
 2) Create an [Algolia.com](https://www.algolia.com) account. Create an Indices Index that reflects the project name in Firebase.
 3) Open `js/config.js` in a text editor, like NotePad, etc.
-- Firebase Cloud Messaging Key -> console.firebase.google.com/project/(PROJECT_ID)/settings/cloudmessaging
-- [Firebase configuration info](https://firebase.google.com/docs/web/setup) (Scroll half way down)
+- Firebase Cloud Messaging Key -> https://console.firebase.google.com/project/(PROJECT_ID)/settings/cloudmessaging
+- Firebase configuration info -> (https://console.firebase.google.com/project/(PROJECT_ID)/settings/general) Scroll down to `SDK setup and configuration` and click the radio button for `Config`.
 - Algolia API Keys -> algolia.com/apps/(APP_ID)/api-keys/all
 4) On firebase.com, create a Firestore data collection. Edit the rules to:
 ```
